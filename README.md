@@ -84,8 +84,7 @@ Add to your MCP settings (`settings.json`):
   "mcp.servers": {
     "graphiti": {
       "command": "python",
-      "args": ["-m", "graphiti_mcp.server"],
-      "cwd": "C:\\Users\\Lenovo\\Desktop\\Graphiti"
+      "args": ["-m", "graphiti_mcp.server"]
     }
   }
 }
@@ -100,8 +99,7 @@ Add to `claude_desktop_config.json`:
   "mcpServers": {
     "graphiti": {
       "command": "python",
-      "args": ["-m", "graphiti_mcp.server"],
-      "cwd": "C:\\Users\\Lenovo\\Desktop\\Graphiti"
+      "args": ["-m", "graphiti_mcp.server"]
     }
   }
 }

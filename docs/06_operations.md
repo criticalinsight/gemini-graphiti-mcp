@@ -30,7 +30,7 @@ Now, simply backing up the `falkordb_data` folder on your host machine will back
 
 ### Backing up Mem0
 
-Mem0 stores its data in the `src/.mem0_data` directory (SQLite + Chroma files).
+Mem0 stores its data in the `.mem0_data` directory (SQLite + Chroma files).
 **Action**: Periodically zip/copy this folder to a safe location.
 
 ## Updates
